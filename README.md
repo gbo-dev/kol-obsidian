@@ -5,3 +5,5 @@ Carbon is an OLED dark theme with regular headings, Gruvbox syntax colors and op
 Copy `themes/Carbon` into your vault’s `.obsidian/themes/`, then select Carbon in Appearance with dark mode enabled. Open a copy of the note in `examples/` to compare Live Preview and Reading view.
 
 The `v1.0.0` tag preserves the first stable design. Keep experimental CSS in `trials/` and future plugin projects in `plugins/`. Keep personal vault data out of this repository.
+
+For the V1.0.1 layout, enable Readable line length in Editor settings and disable any competing page-width snippet. The note column centers at 680px and shrinks with the pane. Install the [T3 and scrollbar snippets](trials/README.md) for the matching desktop workspace.

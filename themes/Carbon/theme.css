@@ -1,5 +1,6 @@
 /* Carbon • 1.0 — keep the vault's fonts and native tab geometry. */
 body.theme-dark {
+  --file-line-width: 680px;
   --background-primary: #000000;
   --background-primary-alt: #0e0e10;
   --background-secondary: #09090a;
@@ -43,7 +44,7 @@ body.theme-dark {
   --nav-heading-color: #cdcdcf;
   --divider-color: #202023;
   --code-background: #111113;
-  --code-inline-background: #321916;
+  --code-inline-background: #302d26;
   --code-inline-radius: 4px;
   --code-normal: var(--carbon-paper);
   --code-comment: #665c54;
@@ -91,7 +92,7 @@ body.theme-dark {
 }
 .theme-dark .markdown-rendered code:not(pre code),
 .theme-dark .cm-s-obsidian span.cm-inline-code:not(.cm-hmd-indented-code) {
-  color: var(--carbon-red);
+  color: var(--carbon-yellow);
 }
 .theme-dark :is(.inline-title, .cm-header-1, .cm-header-2, .markdown-rendered h1, .markdown-rendered h2) {
   letter-spacing: -0.025em;

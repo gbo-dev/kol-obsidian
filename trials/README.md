@@ -1,9 +1,8 @@
-# Desktop layout trials
+# Carbon desktop layout
 
-Copy the CSS files into the vault’s `.obsidian/snippets/` directory and reload snippets in Settings → Appearance. Start with Carbon in dark mode. Enable one at a time for comparison. Turn all three off for the V1 baseline.
+Copy both CSS files to the vault’s `.obsidian/snippets/` directory, reload snippets under Settings → Appearance and enable both in dark mode.
 
-- **Carbon - Linear** makes the file tree denser and marks the active note with a blue edge. Compare a nested folder and a long filename.
-- **Carbon - T3** puts the sidebar in an inset panel and blends the editor header into the black canvas. Test with the sidebar expanded and collapsed.
-- **Carbon - Raycast** changes the quick switcher and command palette. Open either, move the selection and look at the keyboard hints.
+- **Carbon - T3** adds the inset File Explorer, rounded document tabs, subtle pane dividers and a compact editor header.
+- **Carbon - Scrollbar** gives the File Explorer a 4px scrollbar thumb with a 10px drag area. It works independently of the layout.
 
-The snippets add no commands and change no notes.
+Turn off both snippets for the base theme.
