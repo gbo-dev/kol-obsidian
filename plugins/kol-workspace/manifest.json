@@ -1,0 +1,9 @@
+{
+  "id": "kol-workspace",
+  "name": "Kol Workspace",
+  "version": "1.2.0",
+  "minAppVersion": "1.6.0",
+  "description": "Focus mode, compact properties and file type indicators for Kol.",
+  "author": "Local",
+  "isDesktopOnly": true
+}

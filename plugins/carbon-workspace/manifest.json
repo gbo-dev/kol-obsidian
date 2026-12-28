@@ -1,9 +1,0 @@
-{
-  "id": "carbon-workspace",
-  "name": "Carbon Workspace",
-  "version": "1.1.0",
-  "minAppVersion": "1.6.0",
-  "description": "Focus mode, compact properties and file type indicators for Carbon.",
-  "author": "Local",
-  "isDesktopOnly": true
-}

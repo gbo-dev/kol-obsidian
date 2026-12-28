@@ -1,6 +1,6 @@
 ---
 tags:
-  - carbon/preview
+  - kol/preview
   - photography
 ---
 # The last ferry
