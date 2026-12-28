@@ -1,0 +1,133 @@
+/* Carbon • 1.0 — keep the vault's fonts and native tab geometry. */
+body.theme-dark {
+  --background-primary: #000000;
+  --background-primary-alt: #0e0e10;
+  --background-secondary: #09090a;
+  --background-secondary-alt: #0d0d0f;
+  --background-modifier-border: #222225;
+  --background-modifier-border-hover: #343438;
+  --background-modifier-border-focus: #515157;
+  --background-modifier-hover: #ffffff0d;
+  --interactive-normal: #202023;
+  --interactive-hover: #2a2a2e;
+  --background-modifier-form-field: #101012;
+  /* Gruvbox accents on OLED black */
+  --carbon-paper: #ebdbb2;
+  --carbon-red: #fb4934;
+  --carbon-yellow: #eebd35;
+  --carbon-olive: #98971a;
+  --carbon-green: #8ec07c;
+  --carbon-blue: #7fa2ac;
+  --text-normal: var(--carbon-paper);
+  --text-highlight-bg: rgb(238 189 53 / 24%);
+  --checkbox-color: var(--carbon-green);
+  --checkbox-color-hover: color-mix(in srgb, var(--carbon-green) 85%, white);
+  --checkbox-marker-color: #000;
+  --checkbox-border-color-hover: var(--carbon-green);
+  --text-selection: rgb(127 162 172 / 32%);
+  --interactive-accent: var(--carbon-blue);
+  --interactive-accent-hover: var(--carbon-green);
+  --text-on-accent: #000;
+  --text-on-accent-inverted: #000;
+  --text-muted: #a1a1a8;
+  --text-faint: #818188;
+  --text-accent: var(--carbon-blue);
+  --text-accent-hover: var(--carbon-green);
+  --nav-item-color: #acacb2;
+  --nav-item-color-hover: #ededf0;
+  --nav-item-color-active: #f6f6f8;
+  --nav-item-background-active: #202023;
+  --nav-item-background-hover: #161618;
+  --nav-item-radius: 5px;
+  --nav-indentation-guide-color: #252528;
+  --nav-heading-color: #cdcdcf;
+  --divider-color: #202023;
+  --code-background: #111113;
+  --code-inline-background: #321916;
+  --code-inline-radius: 4px;
+  --code-normal: var(--carbon-paper);
+  --code-comment: #665c54;
+  --code-function: var(--carbon-yellow);
+  --code-keyword: var(--carbon-red);
+  --code-important: var(--carbon-red);
+  --code-string: var(--carbon-olive);
+  --code-property: var(--carbon-blue);
+  --code-tag: var(--carbon-green);
+  --code-value: var(--carbon-green);
+  --code-operator: var(--carbon-paper);
+  --code-punctuation: var(--carbon-paper);
+  --line-height-normal: 1.6;
+  --inline-title-size: 1.75em;
+  --inline-title-weight: 400;
+  --h1-weight: 400;
+  --h2-weight: 400;
+  --h3-weight: 400;
+  --h4-weight: 400;
+  --h5-weight: 400;
+  --h6-weight: 400;
+  --inline-title-color: var(--carbon-paper);
+  --h1-size: 1.55em;
+  --h2-size: 1.32em;
+  --h3-size: 1.16em;
+  --h4-size: 1.04em;
+  --h1-color: var(--carbon-paper);
+  --h2-color: var(--carbon-paper);
+  --h3-color: var(--carbon-paper);
+  --h4-color: var(--carbon-paper);
+  --h5-color: var(--carbon-paper);
+  --h6-color: var(--carbon-paper);
+  --hr-color: #29292c;
+  --blockquote-border-color: #414147;
+  --blockquote-color: #bdbdc4;
+  --modal-background: #101012;
+  --menu-background: #151517;
+  --prompt-background: #101012;
+  --suggestion-background: #131315;
+}
+/* Prism in Reading view and CodeMirror in Live Preview. */
+.theme-dark .markdown-rendered pre .token.class-name,
+.theme-dark .HyperMD-codeblock .cm-type {
+  color: var(--carbon-green);
+}
+.theme-dark .markdown-rendered code:not(pre code),
+.theme-dark .cm-s-obsidian span.cm-inline-code:not(.cm-hmd-indented-code) {
+  color: var(--carbon-red);
+}
+.theme-dark :is(.inline-title, .cm-header-1, .cm-header-2, .markdown-rendered h1, .markdown-rendered h2) {
+  letter-spacing: -0.025em;
+}
+body.theme-dark:not(.is-mobile) .prompt {
+  border: 1px solid #333337;
+  border-radius: 12px;
+  box-shadow: 0 16px 64px #000b;
+}
+.theme-dark .prompt .suggestion-item.is-selected {
+  background: #242428;
+  color: #fafafa;
+  border-radius: 6px;
+}
+/* Keep the original file explorer toggle and replace only its artwork. */
+body:not(.is-mobile) .nav-folder-title > .tree-item-icon.collapse-icon > svg {
+  display: none;
+}
+body:not(.is-mobile) .nav-folder-title > .tree-item-icon.collapse-icon::before {
+  content: "";
+  display: block;
+  flex: 0 0 15px;
+  width: 15px;
+  height: 15px;
+  background: currentColor;
+  mask: var(--folder-art) center / contain no-repeat;
+  --folder-art: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linejoin='round'%3E%3Cpath d='M2 19V5a1 1 0 0 1 1-1h6l3 3h7a1 1 0 0 1 1 1v3M2 19l3-8h18l-3 8a2 2 0 0 1-2 1H4q-2 0-2-1Z'/%3E%3C/svg%3E");
+}
+body:not(.is-mobile) .nav-folder.is-collapsed > .nav-folder-title > .tree-item-icon.collapse-icon::before {
+  --folder-art: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.7' stroke-linejoin='round'%3E%3Cpath d='M2 18V6q0-2 2-2h5l3 3h8q2 0 2 2v9q0 2-2 2H4q-2 0-2-2Z'/%3E%3C/svg%3E");
+}
+body:not(.is-mobile) .nav-folder-title > .tree-item-icon.collapse-icon {
+  transform: none;
+  color: var(--text-muted);
+  opacity: 1;
+}
+body:not(.is-mobile) .nav-folder:not(.is-collapsed) > .nav-folder-title > .tree-item-icon.collapse-icon {
+  color: var(--text-normal);
+}
