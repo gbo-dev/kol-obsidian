@@ -252,7 +252,7 @@ body.theme-dark:not(.is-mobile) .workspace-leaf-content[data-type="file-explorer
   outline-offset: -1px;
 }
 @media (hover: hover) {
-  body.theme-dark:not(.is-mobile) [data-type="file-explorer"]:not(:hover,:focus-within) .nav-buttons-container {
+  body.theme-dark:not(.is-mobile) [data-type="file-explorer"] .nav-buttons-container:not(:hover, :has(:focus-visible)) {
     opacity: .22;
   }
 }
