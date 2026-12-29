@@ -8,11 +8,11 @@ The plugin labels fenced code in Reading view and adds file icons in the main wi
 
 The file explorer enhancements and focus toggle target the main desktop window. The plugin does not change note contents.
 
-Code blocks have a language badge and wrap and copy buttons. Reading view sizes blocks from rendered content. The editor estimates width from the longest line in a complete top-level fence, using monospace character widths. Turning wrap off scrolls long lines individually in the editor and the entire block in Reading view. Controls are local to the current view.
+Live Preview and Source mode use Obsidian’s native code blocks. In Reading view, blocks expand to fit the rendered code and show a language badge and wrap and copy buttons. Turn wrapping off to scroll the entire block horizontally.
 
 ## Development
 
-The plugin entry point in `src/main.ts` registers focus mode, explorer icons, property visibility and code blocks. Settings are loaded and validated in `src/settings.ts`. Modules register their own cleanup and receive preference changes through update callbacks. Code blocks share one toolbar between Reading view and the CodeMirror editor extension. Fence parsing and wrap tracking are tested without launching Obsidian.
+The plugin entry point in `src/main.ts` registers focus mode, explorer icons, property visibility and code blocks. Settings are loaded and validated in `src/settings.ts`. Modules register their own cleanup and receive preference changes through update callbacks.
 
 Run `npm run check` to type-check, `npm test` for regression tests and `npm run build` to regenerate the runtime bundle. Keep vault-specific preferences out of source control.
 

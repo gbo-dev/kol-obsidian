@@ -5,7 +5,7 @@
   "scripts": {
     "check": "tsc --noEmit",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
-    "build": "npm run check && esbuild src/main.ts --bundle --platform=browser --target=es2022 --format=cjs --external:obsidian --external:@codemirror/* --outfile=main.js"
+    "build": "npm run check && esbuild src/main.ts --bundle --platform=browser --target=es2022 --format=cjs --external:obsidian --outfile=main.js"
   },
   "devDependencies": {
     "@codemirror/state": "6.7.6",

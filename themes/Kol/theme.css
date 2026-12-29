@@ -85,6 +85,24 @@ body.theme-dark {
   --prompt-background: #101012;
   --suggestion-background: #131315;
 }
+/* Keep the gap inside CodeMirror's measured line box for Vim navigation. */
+.cm-s-obsidian .HyperMD-codeblock-end + .cm-line.HyperMD-codeblock-begin-bg {
+  position: relative;
+  isolation: isolate;
+  border-top: 16px solid transparent;
+  border-inline-color: transparent;
+  background-clip: padding-box;
+
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0 calc(-1 * var(--code-border-width));
+    pointer-events: none;
+    border: var(--code-border-width) solid var(--code-border-color);
+    border-bottom: 0;
+    border-radius: var(--code-radius) var(--code-radius) 0 0;
+  }
+}
 /* Prism in Reading view and CodeMirror in Live Preview. */
 .theme-dark .markdown-rendered pre .token.class-name,
 .theme-dark .HyperMD-codeblock .cm-type {
@@ -198,12 +216,6 @@ body.theme-dark:not(.is-mobile) .workspace-leaf-content[data-type="markdown"] > 
     width: fit-content;
     min-width: calc(100% - 2 * var(--kol-outset));
     max-width: 100%;
-  }
-  & .markdown-source-view.is-readable-line-width .cm-content > .HyperMD-codeblock.kol-wide:not(.HyperMD-list-line,.HyperMD-quote) {
-    --kol-code-extra: clamp(0px, (var(--kol-line-width) + 2 * var(--code-padding-x) + 2px - var(--file-line-width)) / 2, var(--kol-outset));
-    margin-inline: calc(-1 * var(--kol-code-extra)) !important;
-    max-width: none !important;
-    width: auto;
   }
   & .markdown-source-view.mod-cm6.is-readable-line-width .cm-content > .cm-table-widget {
     margin-inline: calc(-1 * (var(--kol-outset) + var(--table-drag-handle-size))) !important;

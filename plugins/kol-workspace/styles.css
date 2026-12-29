@@ -31,7 +31,7 @@ body.kol-compact .mod-root .metadata-container:not(:hover,:focus-within,.is-coll
   max-height: 0; overflow: hidden;
 }
 
-/* Fenced code controls straddle the top border in both Markdown modes. */
+/* Fenced code controls straddle the top border in Reading view. */
 .kol-block {
   position: relative;
   margin-block: 1.5rem;
@@ -42,8 +42,7 @@ body.kol-compact .mod-root .metadata-container:not(:hover,:focus-within,.is-coll
   padding: 23px 20px 19px;
   overflow-x: auto;
 }
-.kol-block > pre > button.copy-code-button,
-.cm-line.HyperMD-codeblock-begin:has(> .kol-bar) .code-block-flair { display: none; }
+.kol-block > pre > button.copy-code-button { display: none; }
 .kol-bar {
   position: absolute;
   inset: -13px 15px auto;
@@ -85,22 +84,7 @@ body.kol-compact .mod-root .metadata-container:not(:hover,:focus-within,.is-coll
 .kol-actions button:hover { background: var(--background-modifier-hover); color: var(--text-normal); }
 .kol-actions button[aria-pressed=true] { color: var(--kol-yellow,var(--text-accent)); }
 .kol-actions button:focus-visible { outline: 1px solid var(--text-accent); outline-offset: -2px; }
-.cm-line:not(.HyperMD-codeblock-begin) > .kol-bar { display: none; }
-.cm-s-obsidian .cm-line.HyperMD-codeblock-begin:has(> .kol-bar) {
-  position: relative;
-  overflow: visible;
-  /* Obsidian resets margins on every direct child of .cm-content with !important. */
-  margin-top: 22px !important;
-}
-/* The badge extends 13px inside the border when the raw fence is visible. */
-.cm-s-obsidian .cm-line.HyperMD-codeblock-begin:has(> .kol-bar):has(.cm-formatting-code-block) {
-  padding-top: 17px;
-}
-.markdown-rendered .kol-block.kol-nowrap > pre > code,
-.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock.kol-nowrap {
+.markdown-rendered .kol-block.kol-nowrap > pre > code {
   white-space: pre !important;
   overflow-wrap: normal !important;
-}
-.markdown-source-view.mod-cm6 .cm-line.HyperMD-codeblock.kol-nowrap:not(.HyperMD-codeblock-begin) {
-  overflow-x: auto;
 }

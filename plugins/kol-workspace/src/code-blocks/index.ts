@@ -1,9 +1,8 @@
 import type { Plugin } from "obsidian";
-import { codeTools } from "./editor";
 import { bar } from "./toolbar";
 export function registerCodeBlocks(plugin: Plugin) {
-  plugin.registerEditorExtension(codeTools);
   plugin.registerMarkdownPostProcessor((el) => {
+    if (el.closest(".markdown-source-view")) return;
     for (const code of el.querySelectorAll("pre > code")) {
       const pre = code.parentElement!;
       if (

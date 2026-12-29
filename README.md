@@ -17,6 +17,6 @@ npm test
 npm run build
 ```
 
-Copy `manifest.json`, `main.js` and `styles.css` to `.obsidian/plugins/kol-workspace/`. Reload Obsidian and enable Kol Workspace. The build generates `main.js` and leaves Obsidian and CodeMirror to the host application.
+Copy `manifest.json`, `main.js` and `styles.css` to `.obsidian/plugins/kol-workspace/`. Reload Obsidian and enable Kol Workspace. The build generates `main.js` and leaves Obsidian to the host application.
 
 See the [plugin guide](plugins/kol-workspace/README.md) for shortcuts and module boundaries. Try the sample in [examples](examples) in both Live Preview and Reading view.
