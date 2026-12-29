@@ -2,7 +2,6 @@ import { Plugin, setIcon } from "obsidian";
 import type { Settings } from "./settings";
 const types = new Map(
   Object.entries({
-    md: "file-text",
     pdf: "book-open",
     canvas: "layout-dashboard",
     base: "table",
