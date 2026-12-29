@@ -89,7 +89,8 @@ body.kol-compact .mod-root .metadata-container:not(:hover,:focus-within,.is-coll
 .cm-s-obsidian .cm-line.HyperMD-codeblock-begin:has(> .kol-bar) {
   position: relative;
   overflow: visible;
-  margin-top: 14px;
+  /* Obsidian resets margins on every direct child of .cm-content with !important. */
+  margin-top: 22px !important;
 }
 /* The badge extends 13px inside the border when the raw fence is visible. */
 .cm-s-obsidian .cm-line.HyperMD-codeblock-begin:has(> .kol-bar):has(.cm-formatting-code-block) {
