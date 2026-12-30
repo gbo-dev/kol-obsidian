@@ -27,7 +27,7 @@ function decorate(root: Element) {
     if (icon?.dataset.icon === name) continue;
     if (!icon) {
       icon = document.createElement("span");
-      icon.className = "kol-file-icon";
+      icon.className = "tree-item-icon kol-file-icon";
       icon.setAttribute("aria-hidden", "true");
       row.prepend(icon);
     }

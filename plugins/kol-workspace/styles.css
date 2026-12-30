@@ -8,15 +8,14 @@ body.kol-focus .workspace-split.mod-root { flex: 1 1 100% !important; }
 body.kol-focus.kol-dim .mod-active .cm-editor .cm-content:has(.cm-active) > .cm-line:not(.cm-active,:hover) {
   opacity: .48;
 }
-.kol-file-icon {
-  display: inline-flex;
-  align-self: center;
+/* Use Obsidian's folder icon gutter so sibling labels stay aligned. */
+.nav-file-title .tree-item-icon.kol-file-icon {
   pointer-events: none;
-  flex: none;
   color: var(--text-faint);
+}
+.nav-file-title .tree-item-icon.kol-file-icon .svg-icon {
   --icon-size: 14px;
   --icon-stroke: 1.65;
-  margin-inline-end: 6px;
 }
 .nav-file-title.is-active .kol-file-icon { color: var(--text-accent); }
 body.kol-extensions .nav-file-title[data-path$=".md" i]:not(:has(.nav-file-tag))::after {
