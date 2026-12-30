@@ -2,6 +2,9 @@
 
 [Install](docs/install.md) · [Documentation](docs/README.md)
 
+> [!NOTE]
+> This is a work in progress. I’m exploring how to make Obsidian feel more like my own.
+
 Use either project on its own or install both. Tested on **Obsidian 1.16.2**.
 
 | Project | What you get |
