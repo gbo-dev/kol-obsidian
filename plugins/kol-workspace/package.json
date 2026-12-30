@@ -8,11 +8,10 @@
     "build": "npm run check && esbuild src/main.ts --bundle --platform=browser --target=es2022 --format=cjs --external:obsidian --outfile=main.js"
   },
   "devDependencies": {
-    "@codemirror/state": "6.7.6",
-    "@codemirror/view": "6.43.13",
     "esbuild": "0.28.2",
     "obsidian": "1.16.0",
-    "prettier": "3.10.3",
     "typescript": "5.9.3"
-  }
+  },
+  "license": "MIT",
+  "author": "gbo-dev"
 }
